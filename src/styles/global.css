@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@config "../../tailwind.config.mjs";
+
+:root {
+  color-scheme: dark;
+  --background: #101010;
+  --sec: #a476ff;
+  --white: #dfdfdf;
+  --white-icon: #f3f3f398;
+  --white-icon-tr: #f3f3f310;
+  --container: #181818;
+  --component-bg: #171717e8;
+  --line: #ffffff1a;
+  --pink: #a476ff;
+}
+
+@font-face {
+  font-family: "Montserrat Variable";
+  src: url("/fonts/montserrat-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  min-width: 320px;
+  background: var(--background);
+  color: var(--white);
+  font-family: "Montserrat Variable", -apple-system, system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+::selection { background: var(--sec); color: var(--background); }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--container); }
+::-webkit-scrollbar-thumb { background: #38333f; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--sec); }
+* { scrollbar-width: thin; scrollbar-color: #38333f var(--container); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

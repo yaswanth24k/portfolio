@@ -1,0 +1,29 @@
+﻿---
+const endpoint = import.meta.env.PUBLIC_FORMSPREE_ENDPOINT;
+---
+<section id="contact" class="w-full border-t border-[#ffffff10] py-14 md:py-20" aria-labelledby="contact-title">
+  <div class="mx-auto max-w-5xl">
+    <p class="mb-2 text-lg text-[var(--sec)] shiny-sec">Let’s talk</p>
+    <h2 id="contact-title" class="mb-6 text-4xl font-medium text-[var(--white)] md:text-5xl">Contact</h2>
+    <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+      <div class="text-[var(--white-icon)]">
+        <p class="mb-5 leading-relaxed">Interested in Java backend development, collaboration, or technical discussions? Feel free to reach out.</p>
+        <a class="inline-flex items-center gap-2 text-[var(--white)] underline decoration-[var(--sec)] underline-offset-4" href="mailto:saiyaswanth24k@email.com">saiyaswanth24k@email.com</a>
+        <div class="mt-5 flex gap-5 text-sm">
+          <a target="_blank" rel="noopener noreferrer" class="hover:text-white" href="https://github.com/yaswanth24k">GitHub</a>
+          <a target="_blank" rel="noopener noreferrer" class="hover:text-white" href="https://linkedin.com/in/sai-yaswanth-863a39373">LinkedIn</a>
+        </div>
+      </div>
+      <div>
+        {endpoint && (
+          <form action={endpoint} method="POST" class="flex flex-col gap-4">
+            <label class="sr-only" for="contact-name">Name</label><input id="contact-name" type="text" name="name" placeholder="Name" required class="rounded-lg border border-[var(--white-icon-tr)] bg-[#1414149c] px-4 py-3 text-[var(--white)] focus:outline-none focus:ring-2 focus:ring-[var(--sec)]" />
+            <label class="sr-only" for="contact-email">Email</label><input id="contact-email" type="email" name="email" placeholder="Email" required class="rounded-lg border border-[var(--white-icon-tr)] bg-[#1414149c] px-4 py-3 text-[var(--white)] focus:outline-none focus:ring-2 focus:ring-[var(--sec)]" />
+            <label class="sr-only" for="contact-message">Message</label><textarea id="contact-message" name="message" placeholder="Message" rows="5" required class="resize-y rounded-lg border border-[var(--white-icon-tr)] bg-[#1414149c] px-4 py-3 text-[var(--white)] focus:outline-none focus:ring-2 focus:ring-[var(--sec)]"></textarea>
+            <button type="submit" class="rounded-lg border border-[var(--white-icon-tr)] bg-[#ffffff10] px-4 py-3 text-[var(--white)] transition hover:border-[#a476ff66]">Send message</button>
+          </form>
+        )}
+      </div>
+    </div>
+  </div>
+</section>
