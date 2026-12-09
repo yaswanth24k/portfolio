@@ -1,45 +1,3 @@
-<<<<<<< HEAD
-# DarkMinimal - Free Tailwind CSS & Astro Portfolio Website Template
-#### Preview
-
- - [Demo](https://themewagon.github.io/dark-minimal/)
-
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/dark-minimal/)
-
-## Getting Started
-
-1. Clone Repository
-```
-git clone https://github.com/themewagon/dark-minimal.git
-```
-2. Install Dependencies
-```
-npm i
-```
-3. Run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-## Author 
-```
-Design and code is completely written by Andres Hernandez and development team. 
-```
-
-## License
-
- - Design and Code is Copyright &copy; <a href="https://github.com/Gothsec" target="_blank">Andres Hernandez</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
-=======
 # R Sai Yaswanth — Developer Portfolio
 
 A personal developer portfolio showcasing my technical skills, projects, education, and experience as a Computer Science Engineering student specializing in Java backend development.
@@ -189,4 +147,3 @@ pnpm preview
 ---
 
 *Building, learning, and engineering better solutions — one project at a time.*
->>>>>>> 6ea2ede575c01d08288d1192855ea6640e99febf
